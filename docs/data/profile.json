@@ -1,0 +1,757 @@
+{
+ "generated": "2026-12-30T08:10:55.183Z",
+ "user": {
+  "login": "shrutayyy07",
+  "name": "Shruti Samal",
+  "bio": "CS (AI & ML) @ MUJ",
+  "avatar": "https://avatars.githubusercontent.com/u/1",
+  "location": "Jaipur, India",
+  "url": "https://github.com/shrutayyy07"
+ },
+ "totals": {
+  "repos": 32,
+  "languages": 6,
+  "bytes": 1915839,
+  "kloc": "43k",
+  "lastActive": "Dec 2026"
+ },
+ "languages": [
+  {
+   "name": "JavaScript",
+   "bytes": 672210,
+   "pct": 35.08697755917903,
+   "color": "#f1e05a"
+  },
+  {
+   "name": "Java",
+   "bytes": 527250,
+   "pct": 27.52057975644091,
+   "color": "#b07219"
+  },
+  {
+   "name": "TypeScript",
+   "bytes": 284634,
+   "pct": 14.856885155798583,
+   "color": "#3178c6"
+  },
+  {
+   "name": "Python",
+   "bytes": 260739,
+   "pct": 13.609650915343094,
+   "color": "#3572A5"
+  },
+  {
+   "name": "CSS",
+   "bytes": 123567,
+   "pct": 6.449759087271947,
+   "color": "#563d7c"
+  },
+  {
+   "name": "HTML",
+   "bytes": 47439,
+   "pct": 2.47614752596643,
+   "color": "#e34c26"
+  }
+ ],
+ "repos": [
+  {
+   "name": "HearIntent",
+   "description": "A three-service platform: a Next.js frontend, a reactive Spring Boot backend and a Python gRPC worker that runs the AI models, with PostgreSQL for storage.",
+   "tagline": "Speech intelligence platform",
+   "url": "https://github.com/shrutayyy07/HearIntent",
+   "homepage": "",
+   "language": "JavaScript",
+   "languages": [
+    "JavaScript",
+    "Java",
+    "Python",
+    "CSS"
+   ],
+   "topics": [
+    "ai",
+    "ml"
+   ],
+   "stack": [
+    "Next.js",
+    "Spring Boot WebFlux",
+    "Python",
+    "gRPC",
+    "PostgreSQL"
+   ],
+   "featured": true,
+   "order": 1,
+   "updated": "2026-12-28",
+   "created": "2025-05-01",
+   "size": 1200
+  },
+  {
+   "name": "ScanConvey",
+   "description": "Detects objects on a moving conveyor belt in video. Filters detections to the belt boundary, logs video, and sits behind OTP login. Built over several iterations during my internship.",
+   "tagline": "Conveyor belt detection",
+   "url": "https://github.com/shrutayyy07/ScanConvey",
+   "homepage": "",
+   "language": "Java",
+   "languages": [
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "HTML"
+   ],
+   "topics": [
+    "ai",
+    "ml"
+   ],
+   "stack": [
+    "YOLOv8",
+    "OpenCV",
+    "Python"
+   ],
+   "featured": true,
+   "order": 2,
+   "updated": "2026-12-25",
+   "created": "2025-05-02",
+   "size": 1180
+  },
+  {
+   "name": "IntelliCore",
+   "description": "Extracts metadata from uploaded documents, scores confidence with fuzzy logic, and protects the API with JWT auth. It grew out of an earlier Spring Boot project, DocVault.",
+   "tagline": "Document analytics platform",
+   "url": "https://github.com/shrutayyy07/IntelliCore",
+   "homepage": "",
+   "language": "TypeScript",
+   "languages": [
+    "Java",
+    "TypeScript",
+    "CSS",
+    "HTML"
+   ],
+   "topics": [
+    "ai",
+    "ml"
+   ],
+   "stack": [
+    "Apache Tika",
+    "JWT",
+    "Docker",
+    "TypeScript"
+   ],
+   "featured": true,
+   "order": 3,
+   "updated": "2026-12-22",
+   "created": "2025-05-03",
+   "size": 1160
+  },
+  {
+   "name": "CineMatch",
+   "description": "Content-based movie recommender returning the five closest titles with k-nearest neighbours.",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/CineMatch",
+   "homepage": "",
+   "language": "Python",
+   "languages": [
+    "JavaScript",
+    "Java",
+    "Python",
+    "CSS"
+   ],
+   "topics": [
+    "ai",
+    "ml"
+   ],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-12-19",
+   "created": "2025-05-04",
+   "size": 1140
+  },
+  {
+   "name": "class2event",
+   "description": "class2event project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/class2event",
+   "homepage": "",
+   "language": "CSS",
+   "languages": [
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "HTML"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-12-16",
+   "created": "2025-05-05",
+   "size": 1120
+  },
+  {
+   "name": "DocVault",
+   "description": "DocVault project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/DocVault",
+   "homepage": "",
+   "language": "HTML",
+   "languages": [
+    "Java",
+    "TypeScript",
+    "CSS",
+    "HTML"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-12-13",
+   "created": "2025-05-06",
+   "size": 1100
+  },
+  {
+   "name": "eclss-anomaly",
+   "description": "eclss anomaly project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/eclss-anomaly",
+   "homepage": "",
+   "language": "JavaScript",
+   "languages": [
+    "JavaScript",
+    "Java",
+    "Python",
+    "CSS"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-12-10",
+   "created": "2025-05-07",
+   "size": 1080
+  },
+  {
+   "name": "portfolio-website",
+   "description": "portfolio website project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/portfolio-website",
+   "homepage": "https://shrutisamalportfolio.vercel.app",
+   "language": "Java",
+   "languages": [
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "HTML"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-12-07",
+   "created": "2025-05-08",
+   "size": 1060
+  },
+  {
+   "name": "isro-climate-twin",
+   "description": "isro climate twin project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/isro-climate-twin",
+   "homepage": "",
+   "language": "TypeScript",
+   "languages": [
+    "Java",
+    "TypeScript",
+    "CSS",
+    "HTML"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-12-04",
+   "created": "2025-05-09",
+   "size": 1040
+  },
+  {
+   "name": "dsa-practice",
+   "description": "dsa practice project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/dsa-practice",
+   "homepage": "",
+   "language": "Python",
+   "languages": [
+    "JavaScript",
+    "Java",
+    "Python",
+    "CSS"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-12-01",
+   "created": "2025-05-10",
+   "size": 1020
+  },
+  {
+   "name": "java-oop-lab",
+   "description": "java oop lab project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/java-oop-lab",
+   "homepage": "",
+   "language": "CSS",
+   "languages": [
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "HTML"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-11-28",
+   "created": "2025-05-11",
+   "size": 1000
+  },
+  {
+   "name": "ml-miniproject",
+   "description": "ml miniproject project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/ml-miniproject",
+   "homepage": "",
+   "language": "HTML",
+   "languages": [
+    "Java",
+    "TypeScript",
+    "CSS",
+    "HTML"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-11-25",
+   "created": "2025-05-12",
+   "size": 980
+  },
+  {
+   "name": "react-todo",
+   "description": "react todo project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/react-todo",
+   "homepage": "",
+   "language": "JavaScript",
+   "languages": [
+    "JavaScript",
+    "Java",
+    "Python",
+    "CSS"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-11-22",
+   "created": "2025-05-13",
+   "size": 960
+  },
+  {
+   "name": "spring-rest-demo",
+   "description": "spring rest demo project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/spring-rest-demo",
+   "homepage": "",
+   "language": "Java",
+   "languages": [
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "HTML"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-11-19",
+   "created": "2025-05-14",
+   "size": 940
+  },
+  {
+   "name": "opencv-experiments",
+   "description": "opencv experiments project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/opencv-experiments",
+   "homepage": "",
+   "language": "TypeScript",
+   "languages": [
+    "Java",
+    "TypeScript",
+    "CSS",
+    "HTML"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-11-16",
+   "created": "2025-05-15",
+   "size": 920
+  },
+  {
+   "name": "notes-app",
+   "description": "notes app project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/notes-app",
+   "homepage": "",
+   "language": "Python",
+   "languages": [
+    "JavaScript",
+    "Java",
+    "Python",
+    "CSS"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-11-13",
+   "created": "2025-05-16",
+   "size": 900
+  },
+  {
+   "name": "weather-dash",
+   "description": "weather dash project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/weather-dash",
+   "homepage": "",
+   "language": "CSS",
+   "languages": [
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "HTML"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-11-10",
+   "created": "2025-05-17",
+   "size": 880
+  },
+  {
+   "name": "bank-system",
+   "description": "bank system project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/bank-system",
+   "homepage": "",
+   "language": "HTML",
+   "languages": [
+    "Java",
+    "TypeScript",
+    "CSS",
+    "HTML"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-11-07",
+   "created": "2025-05-18",
+   "size": 860
+  },
+  {
+   "name": "chat-socket",
+   "description": "chat socket project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/chat-socket",
+   "homepage": "",
+   "language": "JavaScript",
+   "languages": [
+    "JavaScript",
+    "Java",
+    "Python",
+    "CSS"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-11-04",
+   "created": "2025-05-19",
+   "size": 840
+  },
+  {
+   "name": "sorting-visualiser",
+   "description": "sorting visualiser project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/sorting-visualiser",
+   "homepage": "",
+   "language": "Java",
+   "languages": [
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "HTML"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-11-01",
+   "created": "2025-05-20",
+   "size": 820
+  },
+  {
+   "name": "py-scripts",
+   "description": "py scripts project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/py-scripts",
+   "homepage": "",
+   "language": "TypeScript",
+   "languages": [
+    "Java",
+    "TypeScript",
+    "CSS",
+    "HTML"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-10-29",
+   "created": "2025-05-21",
+   "size": 800
+  },
+  {
+   "name": "css-playground",
+   "description": "css playground project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/css-playground",
+   "homepage": "",
+   "language": "Python",
+   "languages": [
+    "JavaScript",
+    "Java",
+    "Python",
+    "CSS"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-10-26",
+   "created": "2025-05-22",
+   "size": 780
+  },
+  {
+   "name": "leetcode",
+   "description": "leetcode project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/leetcode",
+   "homepage": "",
+   "language": "CSS",
+   "languages": [
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "HTML"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-10-23",
+   "created": "2025-05-23",
+   "size": 760
+  },
+  {
+   "name": "dbms-lab",
+   "description": "dbms lab project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/dbms-lab",
+   "homepage": "",
+   "language": "HTML",
+   "languages": [
+    "Java",
+    "TypeScript",
+    "CSS",
+    "HTML"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-10-20",
+   "created": "2025-05-24",
+   "size": 740
+  },
+  {
+   "name": "os-lab",
+   "description": "os lab project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/os-lab",
+   "homepage": "",
+   "language": "JavaScript",
+   "languages": [
+    "JavaScript",
+    "Java",
+    "Python",
+    "CSS"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-10-17",
+   "created": "2025-05-25",
+   "size": 720
+  },
+  {
+   "name": "cn-lab",
+   "description": "cn lab project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/cn-lab",
+   "homepage": "",
+   "language": "Java",
+   "languages": [
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "HTML"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-10-14",
+   "created": "2025-05-26",
+   "size": 700
+  },
+  {
+   "name": "flask-api",
+   "description": "flask api project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/flask-api",
+   "homepage": "",
+   "language": "TypeScript",
+   "languages": [
+    "Java",
+    "TypeScript",
+    "CSS",
+    "HTML"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-10-11",
+   "created": "2025-05-27",
+   "size": 680
+  },
+  {
+   "name": "node-auth",
+   "description": "node auth project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/node-auth",
+   "homepage": "",
+   "language": "Python",
+   "languages": [
+    "JavaScript",
+    "Java",
+    "Python",
+    "CSS"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-10-08",
+   "created": "2025-05-28",
+   "size": 660
+  },
+  {
+   "name": "ts-utils",
+   "description": "ts utils project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/ts-utils",
+   "homepage": "",
+   "language": "CSS",
+   "languages": [
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "HTML"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-10-05",
+   "created": "2025-05-29",
+   "size": 640
+  },
+  {
+   "name": "vite-starter",
+   "description": "vite starter project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/vite-starter",
+   "homepage": "",
+   "language": "HTML",
+   "languages": [
+    "Java",
+    "TypeScript",
+    "CSS",
+    "HTML"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-10-02",
+   "created": "2025-05-30",
+   "size": 620
+  },
+  {
+   "name": "tailwind-cards",
+   "description": "tailwind cards project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/tailwind-cards",
+   "homepage": "",
+   "language": "JavaScript",
+   "languages": [
+    "JavaScript",
+    "Java",
+    "Python",
+    "CSS"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-09-29",
+   "created": "2025-05-31",
+   "size": 600
+  },
+  {
+   "name": "shrutayyy07",
+   "description": "shrutayyy07 project",
+   "tagline": "",
+   "url": "https://github.com/shrutayyy07/shrutayyy07",
+   "homepage": "",
+   "language": "Java",
+   "languages": [
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "HTML"
+   ],
+   "topics": [],
+   "stack": [],
+   "featured": false,
+   "order": 99,
+   "updated": "2026-09-26",
+   "created": "2025-06-01",
+   "size": 580
+  }
+ ]
+}
